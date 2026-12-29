@@ -1,0 +1,14 @@
+(build
+ (version 1)
+ (erc "ERC")
+ (drc "DRC")
+ (fabrication "Fabrication"
+  (to "out/fabrication")
+  (odb no)
+  (ipc2581 no))
+ (assembly "Assembly"
+  (to "out/assembly"))
+ (documentation "Documentation"
+  (to "out/documentation"))
+ (package "Package"
+  (to "out/{project}-{rev}.zip")))

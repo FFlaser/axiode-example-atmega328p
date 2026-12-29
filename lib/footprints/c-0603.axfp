@@ -1,0 +1,111 @@
+(axfp
+ (format axfp 1)
+ (footprint "starter-c-0603-fp")
+ (name "C 0603 (1608 metric)")
+ (tag "C_0603_1608Metric")
+ (tag "axiode-starter")
+ (category "SMD/Chip")
+ (pad "1")
+ (pad "2")
+ (drawings "footprint"))
+(axd
+ (format axd 0)
+ (obj 0 0 root
+  (doc:uuid "000057a7-0000000000000000c31389def421966e"))
+ (obj 22439 0 symbol
+  (parent 0 0 "}###Xd%")
+  (doc:uid "000057a7-c31389def421966e-0")
+  (sym:kind "footprint")
+  (sym:name "C 0603 (1608 metric)"))
+ (obj 22439 5 pad
+  (parent 22439 0 "}###Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 -775000 0))
+  (pad:name "1")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 6 pad
+  (parent 22439 0 "}#$#Xd%")
+  (doc:role "pad")
+  (doc:transform
+   (affine 1 0 0 1 775000 0))
+  (pad:name "2")
+  (pcb:stack
+   (ref 22439 1)))
+ (obj 22439 7 path
+  (parent 22439 0 "}#%#Xd%")
+  (fp:layer "side.fab")
+  (geom
+   (path
+    (m -800000 -400000)
+    (l 800000 -400000)
+    (l 800000 400000)
+    (l -800000 400000)
+    (z)))
+  (pcb:width 100000))
+ (obj 22439 8 path
+  (parent 22439 0 "}#&#Xd%")
+  (fp:layer "side.courtyard")
+  (geom
+   (path
+    (m -1480000 -730000)
+    (l 1480000 -730000)
+    (l 1480000 730000)
+    (l -1480000 730000)
+    (z)))
+  (pcb:width 50000))
+ (obj 22439 9 text
+  (parent 22439 0 "}#'#Xd%")
+  (fill 255)
+  (fp:layer "side.silk")
+  (text:anchor
+   (bytes "00000000000000009048f0ffffffffff"))
+  (text:content "￼")
+  (text:paras
+   (paras
+    (v 2)
+    (para 3
+     (align 1))))
+  (text:runs
+   (bytes "0301030080897a000000010b73656c662e52656644657303524546")))
+ (obj 22439 10 body
+  (parent 22439 0 "}#(#Xd%")
+  (body:bounds "-800000 -400000 0 800000 400000 800000")
+  (body:kind "model")
+  (body:model "sha256:3b0522809f7c0c7d0f97715432b1af92251e26dd74279506e363dde298752642")
+  (body:source "c-0603.step")
+  (doc:name "c-0603.step")
+  (geom
+   (path
+    (m -800000 -400000)
+    (l 800000 -400000)
+    (l 800000 400000)
+    (l -800000 400000)
+    (z))))
+ (obj 22439 1 symbol
+  (parent 0 0 "}#$#Xd%")
+  (doc:uid "000057a7-c31389def421966e-1")
+  (sym:kind "padstack")
+  (sym:name "smd 0.90x0.95"))
+ (obj 22439 2 shape
+  (parent 22439 1 "}###Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -450000 -475000))
+  (fp:layer "side.cu")
+  (shape:params
+   (bytes "0100c0ee6de0fb73d0bb1bd0bb1bd0bb1bd0bb1b00")))
+ (obj 22439 3 shape
+  (parent 22439 1 "}#$#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -450000 -475000))
+  (fp:layer "side.mask")
+  (shape:params
+   (bytes "0100c0ee6de0fb73d0bb1bd0bb1bd0bb1bd0bb1b00")))
+ (obj 22439 4 shape
+  (parent 22439 1 "}#%#Xd%")
+  (doc:transform
+   (affine 1 0 0 1 -450000 -475000))
+  (fp:layer "side.paste")
+  (shape:params
+   (bytes "0100c0ee6de0fb73d0bb1bd0bb1bd0bb1bd0bb1b00"))))

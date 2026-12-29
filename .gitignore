@@ -1,0 +1,10 @@
+# Axiode generated state (project init)
+out/
+.axiode/
+*.axcache
+*.axsnap
+*.axjournal
+models/.cache/
+models/*.mesh
+models/*.proj
+models/*.view
